@@ -1,0 +1,14 @@
+name: webos_db8
+description: Reads db8, the database service of webOS OSE.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+
+dependencies:
+  webos_luna:
+    path: ../webos_luna
+
+dev_dependencies:
+  test: any

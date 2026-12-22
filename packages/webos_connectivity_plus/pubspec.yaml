@@ -1,0 +1,26 @@
+name: webos_connectivity_plus
+description: The connectivity_plus plugin for webOS OSE.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+  flutter: ">=3.32.0"
+
+dependencies:
+  connectivity_plus_platform_interface: ^2.1.0
+  flutter:
+    sdk: flutter
+  webos_luna:
+    path: ../webos_luna
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  plugin:
+    implements: connectivity_plus
+    platforms:
+      linux:
+        dartPluginClass: WebosConnectivityPlus

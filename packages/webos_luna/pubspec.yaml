@@ -1,0 +1,8 @@
+name: webos_luna
+description: Luna service bus calls and launch parameters for Flutter apps on webOS OSE.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+

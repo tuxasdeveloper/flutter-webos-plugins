@@ -1,0 +1,26 @@
+name: webos_url_launcher
+description: The url_launcher plugin for webOS OSE.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+  flutter: ">=3.32.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  url_launcher_platform_interface: ^2.3.2
+  webos_luna:
+    path: ../webos_luna
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  plugin:
+    implements: url_launcher
+    platforms:
+      linux:
+        dartPluginClass: WebosUrlLauncher
