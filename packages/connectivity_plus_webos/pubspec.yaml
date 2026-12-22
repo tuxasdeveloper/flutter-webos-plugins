@@ -1,4 +1,4 @@
-name: webos_connectivity_plus
+name: connectivity_plus_webos
 description: The connectivity_plus plugin for webOS OSE.
 version: 1.0.0
 publish_to: none
@@ -23,4 +23,4 @@ flutter:
     implements: connectivity_plus
     platforms:
       linux:
-        dartPluginClass: WebosConnectivityPlus
+        dartPluginClass: ConnectivityPlusWebos

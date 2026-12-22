@@ -6,7 +6,7 @@ import 'dart:async';
 
 import 'package:connectivity_plus_platform_interface/connectivity_plus_platform_interface.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:webos_connectivity_plus/webos_connectivity_plus.dart';
+import 'package:connectivity_plus_webos/connectivity_plus_webos.dart';
 import 'package:webos_luna/webos_luna.dart';
 
 class _FakeLuna implements Luna {
@@ -29,7 +29,7 @@ Json status({String wired = 'disconnected', String wifi = 'disconnected'}) => {
 
 void main() {
   final luna = _FakeLuna();
-  final plugin = WebosConnectivityPlus(luna);
+  final plugin = ConnectivityPlusWebos(luna);
 
   test('checks the connection', () async {
     luna.reply = status(wired: 'connected');

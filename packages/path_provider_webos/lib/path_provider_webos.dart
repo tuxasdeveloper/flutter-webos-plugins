@@ -11,9 +11,9 @@ import 'package:xdg_directories/xdg_directories.dart' as xdg;
 /// path_provider with the folders that the Linux version cannot find on webOS,
 /// which has no xdg-user-dir. The other folders are in the app's own data and
 /// cache folders, which the launcher script sets.
-class WebosPathProvider extends PathProviderLinux {
+class PathProviderWebos extends PathProviderLinux {
   static void registerWith() {
-    PathProviderPlatform.instance = WebosPathProvider();
+    PathProviderPlatform.instance = PathProviderWebos();
   }
 
   /// webOS has no documents folder for the user, so the app gets its own.

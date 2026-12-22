@@ -12,11 +12,11 @@ const _getStatus = 'luna://com.webos.service.connectionmanager/getStatus';
 /// the plugin needs NetworkManager, which webOS does not have.
 ///
 /// As on other platforms, a connection says nothing about internet access.
-class WebosConnectivityPlus extends ConnectivityPlatform {
-  WebosConnectivityPlus([this._luna]);
+class ConnectivityPlusWebos extends ConnectivityPlatform {
+  ConnectivityPlusWebos([this._luna]);
 
   static void registerWith() {
-    ConnectivityPlatform.instance = WebosConnectivityPlus();
+    ConnectivityPlatform.instance = ConnectivityPlusWebos();
   }
 
   final Luna? _luna;

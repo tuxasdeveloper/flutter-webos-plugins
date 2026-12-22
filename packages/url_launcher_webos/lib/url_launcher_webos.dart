@@ -7,11 +7,11 @@ import 'package:url_launcher_platform_interface/url_launcher_platform_interface.
 import 'package:webos_luna/webos_luna.dart';
 
 /// url_launcher with the webOS browser, which opens http and https links.
-class WebosUrlLauncher extends UrlLauncherPlatform {
-  WebosUrlLauncher([this._luna]);
+class UrlLauncherWebos extends UrlLauncherPlatform {
+  UrlLauncherWebos([this._luna]);
 
   static void registerWith() {
-    UrlLauncherPlatform.instance = WebosUrlLauncher();
+    UrlLauncherPlatform.instance = UrlLauncherWebos();
   }
 
   static const _browser = 'com.webos.app.enactbrowser';

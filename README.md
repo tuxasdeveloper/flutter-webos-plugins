@@ -15,10 +15,10 @@ They are for webOS OSE, not for LG's webOS TV, and contain none of LG's
 |---|---|
 | [`webos_luna`](packages/webos_luna) | Calls webOS services and reads the app's launch parameters |
 | [`webos_db8`](packages/webos_db8) | Reads db8, the webOS database |
-| [`webos_connectivity_plus`](packages/webos_connectivity_plus) | `connectivity_plus` with the webOS connection manager |
-| [`webos_path_provider`](packages/webos_path_provider) | `path_provider` with a documents folder for each app |
-| [`webos_sqflite`](packages/webos_sqflite) | `sqflite` with the SQLite library of the system |
-| [`webos_url_launcher`](packages/webos_url_launcher) | `url_launcher` with the webOS browser |
+| [`connectivity_plus_webos`](packages/connectivity_plus_webos) | `connectivity_plus` with the webOS connection manager |
+| [`path_provider_webos`](packages/path_provider_webos) | `path_provider` with a documents folder for each app |
+| [`sqflite_webos`](packages/sqflite_webos) | `sqflite` with the SQLite library of the system |
+| [`url_launcher_webos`](packages/url_launcher_webos) | `url_launcher` with the webOS browser |
 
 `shared_preferences`, `package_info_plus` and `device_info_plus` need no webOS
 version.
@@ -86,8 +86,8 @@ for all apps (`"caller": "*"`), db8 can use that one instead.
 ## Tests
 
     cd packages/webos_db8 && dart test
-    cd packages/webos_connectivity_plus && flutter test
-    cd packages/webos_url_launcher && flutter test
+    cd packages/connectivity_plus_webos && flutter test
+    cd packages/url_launcher_webos && flutter test
 
 ## Licence
 

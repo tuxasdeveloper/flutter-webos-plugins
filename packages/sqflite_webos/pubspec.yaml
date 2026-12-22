@@ -1,4 +1,4 @@
-name: webos_sqflite
+name: sqflite_webos
 description: The sqflite plugin for webOS OSE.
 version: 1.0.0
 publish_to: none
@@ -19,4 +19,4 @@ flutter:
     implements: sqflite
     platforms:
       linux:
-        dartPluginClass: WebosSqflite
+        dartPluginClass: SqfliteWebos

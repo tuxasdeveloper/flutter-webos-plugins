@@ -1,4 +1,4 @@
-name: webos_path_provider
+name: path_provider_webos
 description: The path_provider plugin for webOS OSE.
 version: 1.0.0
 publish_to: none
@@ -19,4 +19,4 @@ flutter:
     implements: path_provider
     platforms:
       linux:
-        dartPluginClass: WebosPathProvider
+        dartPluginClass: PathProviderWebos
